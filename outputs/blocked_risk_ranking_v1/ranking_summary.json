@@ -1,0 +1,26 @@
+{
+    "protocol": "blocked_protocol_v1",
+    "split": "blocked_failure_val",
+    "images": 32,
+    "provisional_blocks": 29,
+    "top_fraction": 0.1,
+    "baseline_mean_dice": 0.8156284030934873,
+    "learned_spearman": 0.4182551319648093,
+    "uncertainty_spearman": 0.3933284457478005,
+    "correlation_difference": 0.024926686217008776,
+    "bootstrap_ci": [
+        -0.36857425034343716,
+        0.41643610837282286
+    ],
+    "aurc": {
+        "Learned Risk": 0.13955158863304462,
+        "Uncertainty": 0.14736630955032823,
+        "Oracle": 0.0901763115270508
+    },
+    "risk_checkpoint_epoch": 17,
+    "risk_checkpoint_sha256": "2b3fdf00c8af7d1a057015d9e8971c6256cff71baf8f59c417e9f6e305d1a96f",
+    "base_checkpoint_sha256": "ae3d21ee3a64674737b059d8c6c6db75660ccbde0ee3827a193270529d9ff4a0",
+    "checkpoint_selection_split": true,
+    "calibration_evaluated": false,
+    "holdout_evaluated": false
+}

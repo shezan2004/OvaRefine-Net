@@ -1,0 +1,47 @@
+{
+    "image_size": 256,
+    "limitations": [
+        "Patient-level independence is unverified.",
+        "Similarity blocks are heuristic groups, not confirmed patient groups.",
+        "Previously examined dataset images are included in the new partitions.",
+        "Holdouts are not untouched external clinical test datasets.",
+        "Diagnostic category balance has not been verified.",
+        "Dataset file contents are not frozen by split-file checksums."
+    ],
+    "partition_sizes": {
+        "blocked_ceus_dev": 70,
+        "blocked_ceus_holdout": 100,
+        "blocked_failure_train": 128,
+        "blocked_failure_val": 32,
+        "blocked_policy_calibration": 40,
+        "blocked_seg_train": 720,
+        "blocked_seg_val": 80,
+        "blocked_source_holdout": 469
+    },
+    "protocol_name": "blocked_protocol_v1",
+    "rules": {
+        "holdout_based_model_selection": false,
+        "policy_calibration": "blocked_policy_calibration",
+        "reuse_old_checkpoints": false,
+        "risk_refinement_model_selection": "blocked_failure_val",
+        "risk_refinement_training": "blocked_failure_train",
+        "source_evaluation": "blocked_source_holdout",
+        "target_data_used_for_zero_shot_tuning": false,
+        "target_evaluation": "blocked_ceus_holdout",
+        "train_unet_from_scratch": true,
+        "unet_checkpoint_selection": "blocked_seg_val",
+        "unet_training": "blocked_seg_train"
+    },
+    "seed": 42,
+    "segmentation_threshold": 0.5,
+    "similarity_screening": {
+        "broad_hamming_threshold": 6,
+        "broken_blocks": 0,
+        "broken_edges": 0,
+        "candidate_edges": 192,
+        "method": "perceptual_hash",
+        "provisional_blocks": 1481
+    },
+    "total_images": 1639,
+    "unet_base_channels": 16
+}

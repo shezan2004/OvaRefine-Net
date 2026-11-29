@@ -1,0 +1,53 @@
+{
+    "recommended_title": "Lightweight Failure-Risk Estimation and Boundary Refinement Analysis for Cross-Modality Ovarian Tumor Ultrasound Segmentation",
+    "primary_contribution": "Lightweight image-level failure-risk ranking and its limitations under cross-modality distribution shift.",
+    "protocol": "blocked_final_evaluation_v1",
+    "protocol_sha256": "050c4d5cb1562d43e6b366a52648b888db1878f5023076b7da32e83f0956db73",
+    "model_hashes": {
+        "base_checkpoint": "ae3d21ee3a64674737b059d8c6c6db75660ccbde0ee3827a193270529d9ff4a0",
+        "risk_checkpoint": "2b3fdf00c8af7d1a057015d9e8971c6256cff71baf8f59c417e9f6e305d1a96f",
+        "refiner_checkpoint": "72dcd766a1eb8bcc395212b28e259b2d2395f87d1b0a3c53c2a36f23b4c82f38",
+        "predictor": "5852998bc8ef0ca822284afe19e5014959eabe71fc36dbffa69ec7d9cde002ec"
+    },
+    "source_images": 469,
+    "ceus_images": 100,
+    "total_holdout_images": 569,
+    "source_blocks": 432,
+    "ceus_blocks": 76,
+    "qualitative_cases": 10,
+    "frozen_policy": "No_Refinement",
+    "patient_level_independence_verified": false,
+    "external_validation_performed": false,
+    "literature_novelty_verified": false,
+    "clinical_safety_established": false,
+    "contributions": [
+        "A similarity-screened and blocked evaluation protocol for ovarian ultrasound segmentation.",
+        "Quantification of observed B-mode to CEUS segmentation performance degradation.",
+        "A lightweight 8,019-parameter boundary error-risk CNN with positive B-mode image-level ranking evidence.",
+        "Quantification of segmentation error concentration near predicted boundaries.",
+        "Evaluation of a lightweight residual boundary refiner, including improvement and harmful correction cases.",
+        "Empirical distinction between failure-risk ranking and refinement-benefit prediction.",
+        "Computational benchmarking of baseline, refinement and assessment pipelines."
+    ],
+    "limitations": [
+        "Patient-level independence was not verified.",
+        "Similarity blocks are provisional image similarity groups, not confirmed patient groups.",
+        "Earlier exploratory experiments used images from the same overall dataset.",
+        "The reallocated holdouts are not untouched external validation datasets.",
+        "Single random seed for the main frozen training pipeline.",
+        "CEUS holdout contains only 100 images in 76 provisional blocks.",
+        "Post-hoc comparisons were not adjusted for multiple comparisons.",
+        "Fixed-budget refinement bootstrap intervals are conditional on observed selection actions.",
+        "The learned risk scores were not established as calibrated error probabilities.",
+        "Benefit-aware selective refinement superiority was not established.",
+        "The frozen policy disables refinement and misses severe segmentation failures.",
+        "Local boundary correction cannot reliably recover completely mislocalized predictions.",
+        "Qualitative examples are outcome-selected and are not representative random samples.",
+        "Latency was measured on one RTX 2050 using calibration images.",
+        "Clinical safety and clinical effectiveness were not established.",
+        "Literature novelty and external generalizability require further verification."
+    ],
+    "new_model_trained": false,
+    "new_image_inference": false,
+    "thresholds_modified": false
+}

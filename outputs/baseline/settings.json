@@ -1,0 +1,11 @@
+{
+  "data_root": "data/MMOTU",
+  "image_size": 256,
+  "batch_size": 2,
+  "epochs": 1,
+  "patience": 8,
+  "lr": 0.0003,
+  "seed": 42,
+  "out": "outputs/baseline",
+  "num_workers": 0
+}

@@ -1,0 +1,14 @@
+metric,B-mode,CEUS
+images,469.0,100.0
+accepted,394.0,47.0
+refined,0.0,0.0
+flagged,75.0,53.0
+automated_coverage,0.8400852878464818,0.47
+all_image_dice,0.7883309499694676,0.6477572706885455
+automated_dice,0.8089525217149115,0.7427623688327087
+flagged_subset_dice,0.679998959733403,0.5635074666739098
+severe_failures,45.0,26.0
+severe_failures_flagged,15.0,20.0
+missed_severe_failures,30.0,6.0
+flag_recall,0.3333333333333333,0.7692307692307693
+flag_precision,0.2,0.37735849056603776

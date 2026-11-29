@@ -1,0 +1,7 @@
+comparison,eval_images,linked_eval_images,linked_fraction
+seg_train -> seg_val,80,10,0.125
+seg_train -> failure_dev,200,17,0.085
+seg_train -> original_val,469,34,0.07249466950959488
+ceus_train -> ceus_val,100,25,0.25
+refine_train -> refine_val,40,0,0.0
+v3_train -> v3_val,32,0,0.0

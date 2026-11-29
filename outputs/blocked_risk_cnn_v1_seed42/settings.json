@@ -1,0 +1,29 @@
+{
+    "protocol": "blocked_protocol_v1",
+    "epochs": 25,
+    "batch_size": 2,
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "patience": 6,
+    "seed": 42,
+    "input_channels": 6,
+    "output_classes": 3,
+    "band_width": 10,
+    "ignore_index": 255,
+    "loss": "weighted_cross_entropy",
+    "checkpoint_metric": "val_macro_f1",
+    "augmentation": false,
+    "base_checkpoint_sha256": "ae3d21ee3a64674737b059d8c6c6db75660ccbde0ee3827a193270529d9ff4a0",
+    "amp_enabled": true,
+    "class_counts": [
+        743925,
+        86747,
+        129296
+    ],
+    "class_weights": [
+        0.19570162050467263,
+        1.6782981317387182,
+        1.1260002477566096
+    ],
+    "parameters": 8019
+}

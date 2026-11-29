@@ -1,0 +1,5 @@
+scope,method,experiment_e_mean_ms,experiment_f_repeated_mean_ms,difference_f_minus_e_ms
+Risk_CNN_only_GPU,Full_Risk_CNN_6ch,20.04628975868225,21.11249933242798,1.0662095737457307
+Risk_CNN_only_GPU,Risk_CNN_without_uncertainty_5ch,19.403570680618287,20.893957509994507,1.4903868293762201
+Full_pipeline_wall_clock,Full_Risk_CNN_6ch,78.14240749576129,84.29136375023518,6.148956254473887
+Full_pipeline_wall_clock,Risk_CNN_without_uncertainty_5ch,78.79604999325238,84.27105800248682,5.475008009234443

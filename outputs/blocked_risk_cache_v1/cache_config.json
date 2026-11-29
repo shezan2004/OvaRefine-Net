@@ -1,0 +1,27 @@
+{
+    "protocol": "blocked_protocol_v1",
+    "checkpoint_epoch": 29,
+    "checkpoint_sha256": "ae3d21ee3a64674737b059d8c6c6db75660ccbde0ee3827a193270529d9ff4a0",
+    "boundary_width": 10,
+    "prediction_threshold": 0.5,
+    "input_channels": 6,
+    "output_classes": 3,
+    "ignore_index": 255,
+    "training_images": 128,
+    "validation_images": 32,
+    "training_class_counts": [
+        743925,
+        86747,
+        129296
+    ],
+    "uncertainty_formula": "4*p*(1-p)",
+    "class_mapping": {
+        "0": "Correct",
+        "1": "False Positive",
+        "2": "False Negative",
+        "255": "Ignore"
+    },
+    "ground_truth_in_features": false,
+    "calibration_evaluated": false,
+    "holdout_evaluated": false
+}

@@ -1,0 +1,31 @@
+{
+    "images": 128,
+    "features": [
+        "mask_area_fraction",
+        "boundary_area_fraction",
+        "empty_boundary",
+        "empty_prediction",
+        "risk_mean",
+        "risk_top10",
+        "fp_risk_mean",
+        "fn_risk_mean",
+        "fp_risk_top10",
+        "fn_risk_top10",
+        "uncertainty_mean",
+        "uncertainty_top10",
+        "global_uncertainty_mean"
+    ],
+    "feature_count": 13,
+    "baseline_dice": 0.8116111804941133,
+    "refined_dice": 0.8178843041765179,
+    "mean_gain": 0.006273123682404633,
+    "beneficial_images": 84,
+    "harmful_images": 43,
+    "unchanged_images": 1,
+    "oracle_selection_gain": 0.011173025475659409,
+    "corrected_pixels": 40375,
+    "introduced_errors": 32756,
+    "training_seconds": 196.65453249996062,
+    "calibration_evaluated": false,
+    "holdout_evaluated": false
+}

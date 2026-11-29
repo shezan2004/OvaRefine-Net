@@ -1,0 +1,16 @@
+{
+    "protocol": "blocked_protocol_v1",
+    "checkpoint_epoch": 29,
+    "checkpoint_sha256": "ae3d21ee3a64674737b059d8c6c6db75660ccbde0ee3827a193270529d9ff4a0",
+    "dataset": "blocked_failure_train",
+    "images": 128,
+    "boundary_widths": [
+        3,
+        5,
+        10
+    ],
+    "prediction_threshold": 0.5,
+    "uncertainty_ap_width10": 0.40439706706778017,
+    "error_prevalence_width10": 0.22505229340978034,
+    "holdout_evaluated": false
+}

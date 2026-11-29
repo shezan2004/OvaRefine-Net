@@ -1,0 +1,13 @@
+{
+  "subset": "OTU_2d",
+  "split": "E:\\Ten Semester\\cvpr\\CVPR_Project\\Ovarian_Boundary_VSCode_Starter\\outputs\\development_protocol\\model_dev.txt",
+  "n": 200,
+  "threshold": 0.5,
+  "dice_mean": 0.8315189404574963,
+  "iou_mean": 0.7376779755327525,
+  "hd95_mean_resized_pixels_nonempty": 21.44300959605367,
+  "hd95_undefined_images": 0,
+  "forward_ms_mean": 10.28201450186316,
+  "device": "cuda",
+  "peak_cuda_memory_MB": 47.97998046875
+}

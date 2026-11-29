@@ -1,0 +1,13 @@
+{
+  "subset": "OTU_2d",
+  "split": "val.txt",
+  "n": 469,
+  "threshold": 0.5,
+  "dice_mean": 0.6178867196951916,
+  "iou_mean": 0.4832294753948695,
+  "hd95_mean_resized_pixels_nonempty": 46.01884144908132,
+  "hd95_undefined_images": 0,
+  "forward_ms_mean": 8.262607884823657,
+  "device": "cuda",
+  "peak_cuda_memory_MB": 47.97998046875
+}

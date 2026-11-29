@@ -1,0 +1,7 @@
+comparison,observed_difference,valid_repetitions,ci_low,ci_high,ci_excludes_zero,interpretation
+Full minus No-Uncertainty Spearman,-0.0002673245390606427,5000,-0.03319722588604864,0.03342410759585674,False,Positive favors Full 6-channel model
+Full minus Uncertainty Spearman,0.29594902853356597,5000,0.21477051298831937,0.3722151351870076,True,Positive favors Full 6-channel model
+No-Uncertainty minus Uncertainty Spearman,0.2962163530726266,5000,0.21063187198709346,0.3772982056608595,True,Positive favors No-Uncertainty 5-channel model
+No-Uncertainty minus Full AURC,0.0010337569248227985,5000,-0.0038018545627470676,0.006402383152196373,False,Positive favors Full 6-channel model
+Uncertainty minus Full AURC,0.05921541275122427,5000,0.0409674070416604,0.07884331105851336,True,Positive favors Full 6-channel model
+Uncertainty minus No-Uncertainty AURC,0.058181655826401474,5000,0.03776923363333689,0.08024843109121507,True,Positive favors No-Uncertainty 5-channel model

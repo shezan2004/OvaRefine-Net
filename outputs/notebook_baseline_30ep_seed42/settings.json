@@ -1,0 +1,11 @@
+{
+  "data_root": "e:\\Ten Semester\\cvpr\\CVPR_Project\\Ovarian_Boundary_VSCode_Starter\\data\\MMOTU",
+  "image_size": 256,
+  "batch_size": 2,
+  "epochs": 30,
+  "patience": 8,
+  "lr": 0.0003,
+  "seed": 42,
+  "num_workers": 0,
+  "weight_decay": 0.0001
+}

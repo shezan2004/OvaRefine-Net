@@ -1,0 +1,7 @@
+metric,value
+Risk CNN only mean latency reduction (%),3.2061747375750365
+Full pipeline mean latency reduction (%),-0.8364760165938672
+Risk CNN convolution FLOPs reduction (%),1.8404907975460123
+Full pipeline convolution FLOPs reduction (%),0.23504831548707233
+Risk CNN parameter reduction (%),1.7957351290684624
+Risk CNN checkpoint file-size reduction (%),0.8437705998681608

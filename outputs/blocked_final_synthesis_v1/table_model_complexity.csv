@@ -1,0 +1,3 @@
+model,input_channels,parameters,full_pipeline_parameters,risk_cnn_conv_flops,unet_plus_risk_conv_flops,checkpoint_file_mb
+Full_Risk_CNN_6ch,6,8019,1972116,1025507328,8029995008,0.03616809844970703
+Risk_CNN_without_uncertainty_5ch,5,7875,1971972,1006632960,8011120640,0.03586292266845703

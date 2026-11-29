@@ -1,0 +1,7 @@
+group,images,candidate_pairs,images_in_candidate_pairs
+seg_train,720,24,39
+seg_val,80,0,0
+failure_dev,200,1,2
+original_val,469,13,26
+ceus_train,70,7,13
+ceus_val,100,22,29

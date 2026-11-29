@@ -1,0 +1,8 @@
+metric,value
+Baseline latency (ms),23.643879502778873
+Always-refine latency (ms),36.60432399890851
+Frozen policy latency (ms),26.585213496000506
+Full assessment latency (ms),42.1231245045783
+Latency reduction (%),27.37138514894241
+Speedup,1.3768677842070098
+Overhead vs baseline (%),12.440149650043416

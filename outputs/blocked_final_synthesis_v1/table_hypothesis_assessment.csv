@@ -1,0 +1,16 @@
+research_question,hypothesis,evidence,status
+RQ1,Cross-modality segmentation degrades,Observed Dice change: -0.140574,Descriptively supported
+RQ2 — B-mode,Errors are concentrated near predicted boundaries,56.90% errors in 10.91% area,Descriptively supported
+RQ2 — CEUS,Errors are concentrated near predicted boundaries,41.62% errors in 14.42% area,Descriptively supported
+RQ3 — B-mode,spearman_advantage,"0.284214; 95% CI [0.207915, 0.361659]",Positive interval
+RQ3 — B-mode,aurc_reduction,"0.059663; 95% CI [0.040375, 0.080722]",Positive interval
+RQ3 — B-mode,recall_advantage_at_20pct_review,"-0.022222; 95% CI [-0.208333, 0.159091]",Includes zero
+RQ3 — CEUS,spearman_advantage,"0.030819; 95% CI [-0.188292, 0.243202]",Includes zero
+RQ3 — CEUS,aurc_reduction,"0.003956; 95% CI [-0.033198, 0.037712]",Includes zero
+RQ3 — CEUS,recall_advantage_at_20pct_review,"0.076923; 95% CI [-0.136403, 0.333333]",Includes zero
+RQ4 — B-mode,Always-refine improves mean Dice,"Gain 0.001733; 95% CI [-0.001232, 0.004537]",Includes zero
+RQ4 — CEUS,Always-refine improves mean Dice,"Gain 0.018076; 95% CI [0.010201, 0.026608]",Positive interval
+RQ5 — B-mode,Benefit selection outperforms uncertainty,"Difference -0.000159; 95% CI [-0.001122, 0.000836]",Includes zero
+RQ5 — CEUS,Benefit selection outperforms uncertainty,"Difference 0.000544; 95% CI [-0.001340, 0.002420]",Includes zero
+RQ6,Frozen policy reliably identifies severe failures,Missed severe failures: 36,Reliability not established
+RQ7,Bypassing refinement reduces latency,27.37% reduction versus always-refine,Observed in calibration benchmark

@@ -1,0 +1,12 @@
+claim,evidence_status,basis_and_qualification
+Similarity-screened blocked evaluation,Supported with qualification,Evaluation used provisional image-similarity blocks; these are not verified patient groups.
+B-mode-to-CEUS segmentation performance gap,Descriptively supported,Baseline Dice 0.788331 vs 0.647757; IoU 0.687939 vs 0.519123; HD95 27.231 vs 54.858.
+Boundary-localized error concentration,Descriptively supported,B-mode: 56.90% errors in 10.91% selected area; CEUS: 41.62% in 14.42%.
+Risk ranking advantage over uncertainty in B-mode,Supported for ranking metrics only,Spearman advantage and AURC reduction have positive block-bootstrap intervals; AUROC/AP and 20% severe-recall differences include zero.
+Risk ranking advantage over uncertainty in CEUS,Not established,Spearman and AURC block-bootstrap intervals include zero.
+Benefit-aware selection superiority,Not established,Benefit Predictor vs Uncertainty intervals include zero in both modalities.
+Always-refine improvement,Modality-dependent evidence,B-mode mean gain interval includes zero; CEUS mean gain interval is positive.
+Reliable severe-failure flagging,Not established,Frozen no-refinement policy missed 30/45 B-mode and 6/26 CEUS severe failures.
+5-channel end-to-end efficiency advantage,Not established,Experiment F paired block-bootstrap intervals include zero for Risk-CNN-only and full-pipeline latency; memory is effectively identical.
+Patient-level generalization,Not established,Patient-level independence was not verified.
+External clinical generalization or safety,Not established,No untouched external cohort or clinical safety/effectiveness evaluation was performed.

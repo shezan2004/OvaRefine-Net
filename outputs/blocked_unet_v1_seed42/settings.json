@@ -1,0 +1,22 @@
+{
+    "protocol": "blocked_protocol_v1",
+    "architecture": "SmallUNet",
+    "base_channels": 16,
+    "epochs": 30,
+    "batch_size": 2,
+    "image_size": 256,
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "patience": 8,
+    "seed": 42,
+    "optimizer": "AdamW",
+    "threshold": 0.5,
+    "checkpoint_metric": "val_dice",
+    "training_split": "blocked_seg_train",
+    "validation_split": "blocked_seg_val",
+    "reuse_old_weights": false,
+    "device": "cuda",
+    "amp_enabled": true,
+    "torch_version": "2.11.0+cu126",
+    "trainable_parameters": 1964097
+}

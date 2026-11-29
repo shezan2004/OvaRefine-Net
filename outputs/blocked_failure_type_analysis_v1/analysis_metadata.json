@@ -1,0 +1,12 @@
+{
+  "analysis_type": "exploratory_post_hoc",
+  "total_images": 569,
+  "fp_fn_dominance_threshold": 0.7,
+  "meaningful_dice_change": 0.01,
+  "bootstrap_repetitions": 5000,
+  "bootstrap_seed": 42,
+  "patient_independence": "unverified",
+  "cross_modality_patient_overlap": "unverified",
+  "model_retrained": false,
+  "policy_modified": false
+}

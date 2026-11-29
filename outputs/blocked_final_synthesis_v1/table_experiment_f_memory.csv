@@ -1,0 +1,5 @@
+scope,method,resident_before_inference_mb,peak_allocated_mb,incremental_peak_allocated_mb,peak_reserved_mb
+Risk_CNN_only_GPU,Full_Risk_CNN_6ch,3.53662109375,12.662109375,9.12548828125,24.0
+Risk_CNN_only_GPU,Risk_CNN_without_uncertainty_5ch,3.5361328125,12.66162109375,9.12548828125,24.0
+Full_pipeline,Full_Risk_CNN_6ch,9.91357421875,49.7666015625,39.85302734375,62.0
+Full_pipeline,Risk_CNN_without_uncertainty_5ch,9.9130859375,49.76611328125,39.85302734375,62.0

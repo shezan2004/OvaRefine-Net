@@ -1,0 +1,5 @@
+train_split,eval_split,eval_images,broad_candidate_pairs,broad_eval_images,strict_candidate_pairs,strict_eval_images,strict_exposure_pct
+seg_train,seg_val,80,10,10,2,2,2.5
+seg_train,failure_dev,200,20,17,5,5,2.5
+seg_train,original_val,469,35,34,7,7,1.492537313432836
+ceus_train,ceus_val,100,35,25,0,0,0.0

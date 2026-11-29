@@ -1,0 +1,4 @@
+source,group_a,image_a,group_b,image_b,phash_distance,pixel_correlation,mask_iou
+within_split,seg_train,1202,seg_train,1198,2,0.9813952300867809,0.0
+cross_split,ceus_train,165,ceus_val,105,2,0.947815603062072,0.8425518541797612
+cross_split,ceus_train,67,ceus_val,70,2,0.924562146940553,0.9428744560127803

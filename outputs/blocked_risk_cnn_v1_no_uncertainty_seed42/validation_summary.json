@@ -1,0 +1,94 @@
+{
+    "experiment": "risk_cnn_without_uncertainty",
+    "protocol": "blocked_protocol_v1",
+    "best_epoch": 17,
+    "best_validation_macro_f1": 0.5596594456203121,
+    "validation_images": 32,
+    "validation_valid_pixels": 230626,
+    "full_6_channel_model": {
+        "loss": 0.628087009797237,
+        "macro_f1": 0.554445931885887,
+        "accuracy": 0.6217989298691388,
+        "correct_f1": 0.7000273084383075,
+        "fp_f1": 0.4209917092298121,
+        "fn_f1": 0.5423187779895413,
+        "fp_precision": 0.3072763755412398,
+        "fn_precision": 0.39985601749941163,
+        "fp_recall": 0.6683204704152885,
+        "fn_recall": 0.8424829356513622,
+        "error_ap": 0.43328660200627833,
+        "error_auroc": 0.7475218806165136,
+        "uncertainty_ap": 0.4178793209795998,
+        "uncertainty_auroc": 0.72740129550329,
+        "fp_ap": 0.3449478532289456,
+        "fn_ap": 0.445630034310878,
+        "error_prevalence": 0.24303417654557596,
+        "valid_pixels": 230626,
+        "confusion_matrix": [
+            [
+                99973,
+                32206,
+                42397
+            ],
+            [
+                6268,
+                14548,
+                952
+            ],
+            [
+                4809,
+                591,
+                28882
+            ]
+        ]
+    },
+    "no_uncertainty_5_channel_model": {
+        "loss": 0.6570080454479981,
+        "macro_f1": 0.5596594456203121,
+        "accuracy": 0.634663914736413,
+        "correct_f1": 0.7170531108672689,
+        "fp_f1": 0.43059353142891665,
+        "fn_f1": 0.5313316945647508,
+        "fp_precision": 0.32078147156136755,
+        "fn_precision": 0.3991411906087874,
+        "fp_recall": 0.6547225284821757,
+        "fn_recall": 0.7944402310250277,
+        "error_ap": 0.42608646734210365,
+        "error_auroc": 0.7352874805181098,
+        "uncertainty_ap": 0.4178793209795998,
+        "uncertainty_auroc": 0.72740129550329,
+        "fp_ap": 0.3293710853884241,
+        "fn_ap": 0.43902599885140686,
+        "error_prevalence": 0.24303417654557596,
+        "valid_pixels": 230626,
+        "confusion_matrix": [
+            [
+                104883,
+                29751,
+                39942
+            ],
+            [
+                6459,
+                14252,
+                1057
+            ],
+            [
+                6621,
+                426,
+                27235
+            ]
+        ]
+    },
+    "uncertainty_only_baseline": {
+        "error_ap": 0.4178793209795998,
+        "error_auroc": 0.72740129550329,
+        "error_prevalence": 0.24303417654557596,
+        "valid_pixels": 230626
+    },
+    "delta_no_uncertainty_minus_full": {
+        "error_ap": -0.007200134664174684,
+        "error_auroc": -0.01223440009840382
+    },
+    "parameter_reduction_percent": 1.7957351290684624,
+    "note": "The 32-image validation set was used for checkpoint selection. These results are validation results, not an independent final test."
+}

@@ -1,0 +1,4 @@
+modality,holdout_images,provisional_similarity_blocks,patient_level_independence,modality_adaptation
+B-mode,469,432,Unverified,None
+CEUS,100,76,Unverified,None
+Total,569,508,Unverified,None

@@ -1,0 +1,20 @@
+candidate_group_id,num_images,num_splits,splits,members,review_status
+1,2,2,"failure_dev, seg_train",failure_dev:943; seg_train:942,unreviewed
+2,2,2,"seg_train, seg_val",seg_train:1128; seg_val:1129,unreviewed
+3,2,2,"original_val, seg_train",original_val:1393; seg_train:1394,unreviewed
+4,2,2,"seg_train, seg_val",seg_train:888; seg_val:891,unreviewed
+5,2,2,"original_val, seg_train",original_val:253; seg_train:252,unreviewed
+6,2,2,"original_val, seg_train",original_val:39; seg_train:40,unreviewed
+7,2,2,"failure_dev, seg_train",failure_dev:368; seg_train:366,unreviewed
+8,2,2,"failure_dev, seg_train",failure_dev:1250; seg_train:1249,unreviewed
+9,2,2,"original_val, seg_train",original_val:144; seg_train:146,unreviewed
+10,2,2,"original_val, seg_train",original_val:84; seg_train:82,unreviewed
+11,2,2,"original_val, seg_train",original_val:225; seg_train:226,unreviewed
+12,3,3,"failure_dev, original_val, seg_train",failure_dev:232; original_val:234; seg_train:233,unreviewed
+13,2,2,"failure_dev, seg_train",failure_dev:446; seg_train:195,unreviewed
+14,3,3,"failure_dev, original_val, seg_val",failure_dev:1290; original_val:1291; seg_val:1292,unreviewed
+15,2,2,"failure_dev, original_val",failure_dev:892; original_val:890,unreviewed
+16,2,2,"failure_dev, original_val",failure_dev:357; original_val:358,unreviewed
+17,2,2,"failure_dev, original_val",failure_dev:85; original_val:88,unreviewed
+18,2,2,"failure_dev, original_val",failure_dev:1268; original_val:1269,unreviewed
+19,2,2,"failure_dev, original_val",failure_dev:250; original_val:249,unreviewed

@@ -1,0 +1,7 @@
+subset,draft_partition,images,provisional_blocks
+OTU_2d,blocked_failure_dev,200,184
+OTU_2d,blocked_seg_train,720,664
+OTU_2d,blocked_seg_val,80,73
+OTU_2d,blocked_source_holdout,469,432
+OTU_3d,blocked_ceus_dev,70,52
+OTU_3d,blocked_ceus_holdout,100,76

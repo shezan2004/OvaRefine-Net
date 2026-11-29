@@ -1,0 +1,10 @@
+candidate_group_id,members,priority,same_scene_appearance,patient_or_examination_confirmed,review_notes
+2,seg_train:1128; seg_val:1129,P1,unreviewed,unknown,
+3,original_val:1393; seg_train:1394,P1,unreviewed,unknown,
+4,seg_train:888; seg_val:891,P1,unreviewed,unknown,
+5,original_val:253; seg_train:252,P1,unreviewed,unknown,
+6,original_val:39; seg_train:40,P1,unreviewed,unknown,
+9,original_val:144; seg_train:146,P1,unreviewed,unknown,
+10,original_val:84; seg_train:82,P1,unreviewed,unknown,
+11,original_val:225; seg_train:226,P1,unreviewed,unknown,
+12,failure_dev:232; original_val:234; seg_train:233,P1,unreviewed,unknown,

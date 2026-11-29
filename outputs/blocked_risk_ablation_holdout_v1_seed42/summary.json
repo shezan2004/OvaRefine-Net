@@ -1,0 +1,257 @@
+{
+    "experiment": "Frozen B-mode holdout risk-channel ablation",
+    "protocol": "blocked_protocol_v1",
+    "holdout_partition": "blocked_source_holdout",
+    "holdout_images": 469,
+    "holdout_blocks": 432,
+    "holdout_patient_level_independence": "UNVERIFIED",
+    "holdout_was_previously_evaluated_in_cell_102": true,
+    "experiment_c_training_used_holdout": false,
+    "new_training_performed": false,
+    "threshold_modified": false,
+    "checkpoint_modified": false,
+    "full_risk_checkpoint_sha256": "2b3fdf00c8af7d1a057015d9e8971c6256cff71baf8f59c417e9f6e305d1a96f",
+    "no_uncertainty_checkpoint_sha256": "a769dbbbff6754e443c5c09f2bcf707e5b04b736c3fa9eb5740bd2938e0ac48c",
+    "base_unet_checkpoint_sha256": "ae3d21ee3a64674737b059d8c6c6db75660ccbde0ee3827a193270529d9ff4a0",
+    "full_risk_parameters": 8019,
+    "no_uncertainty_parameters": 7875,
+    "parameter_reduction_percent": 1.7957351290684624,
+    "pixel_level_metrics": [
+        {
+            "method": "Full_Risk_CNN_6ch",
+            "boundary_pixels": 3353717,
+            "error_prevalence": 0.2362038895947392,
+            "error_AP": 0.4026910432380145,
+            "error_AUROC": 0.7225750139035044,
+            "FP_AP": 0.4010818537557579,
+            "FN_AP": 0.38280401364962974
+        },
+        {
+            "method": "Risk_CNN_without_uncertainty_5ch",
+            "boundary_pixels": 3353717,
+            "error_prevalence": 0.2362038895947392,
+            "error_AP": 0.4087636128674329,
+            "error_AUROC": 0.7171433013983879,
+            "FP_AP": 0.39237030296489983,
+            "FN_AP": 0.38940987391237386
+        },
+        {
+            "method": "Uncertainty_only",
+            "boundary_pixels": 3353717,
+            "error_prevalence": 0.2362038895947392,
+            "error_AP": 0.4099294503451411,
+            "error_AUROC": 0.7262670593790088,
+            "FP_AP": null,
+            "FN_AP": null
+        }
+    ],
+    "image_level_ranking_metrics": [
+        {
+            "method": "Full_Risk_CNN_6ch",
+            "images": 469,
+            "spearman": 0.6409499268184504,
+            "aurc": 0.12786785060285538
+        },
+        {
+            "method": "Risk_CNN_without_uncertainty_5ch",
+            "images": 469,
+            "spearman": 0.6487883381748123,
+            "aurc": 0.1272414129273464
+        },
+        {
+            "method": "Uncertainty_only",
+            "images": 469,
+            "spearman": 0.3567361220365829,
+            "aurc": 0.18753060785037062
+        }
+    ],
+    "block_level_ranking_metrics": [
+        {
+            "method": "Full_Risk_CNN_6ch",
+            "blocks": 432,
+            "spearman": 0.634236474007235,
+            "aurc": 0.12897746318961073
+        },
+        {
+            "method": "Risk_CNN_without_uncertainty_5ch",
+            "blocks": 432,
+            "spearman": 0.6345037985462957,
+            "aurc": 0.13001122011443353
+        },
+        {
+            "method": "Uncertainty_only",
+            "blocks": 432,
+            "spearman": 0.33828744547366907,
+            "aurc": 0.188192875940835
+        }
+    ],
+    "block_bootstrap_comparisons": [
+        {
+            "comparison": "Full minus No-Uncertainty Spearman",
+            "observed_difference": -0.0002673245390606427,
+            "valid_repetitions": 5000,
+            "ci_low": -0.03319722588604864,
+            "ci_high": 0.03342410759585674,
+            "ci_excludes_zero": false,
+            "interpretation": "Positive favors Full 6-channel model"
+        },
+        {
+            "comparison": "Full minus Uncertainty Spearman",
+            "observed_difference": 0.29594902853356597,
+            "valid_repetitions": 5000,
+            "ci_low": 0.21477051298831937,
+            "ci_high": 0.3722151351870076,
+            "ci_excludes_zero": true,
+            "interpretation": "Positive favors Full 6-channel model"
+        },
+        {
+            "comparison": "No-Uncertainty minus Uncertainty Spearman",
+            "observed_difference": 0.2962163530726266,
+            "valid_repetitions": 5000,
+            "ci_low": 0.21063187198709346,
+            "ci_high": 0.3772982056608595,
+            "ci_excludes_zero": true,
+            "interpretation": "Positive favors No-Uncertainty 5-channel model"
+        },
+        {
+            "comparison": "No-Uncertainty minus Full AURC",
+            "observed_difference": 0.0010337569248227985,
+            "valid_repetitions": 5000,
+            "ci_low": -0.0038018545627470676,
+            "ci_high": 0.006402383152196373,
+            "ci_excludes_zero": false,
+            "interpretation": "Positive favors Full 6-channel model"
+        },
+        {
+            "comparison": "Uncertainty minus Full AURC",
+            "observed_difference": 0.05921541275122427,
+            "valid_repetitions": 5000,
+            "ci_low": 0.0409674070416604,
+            "ci_high": 0.07884331105851336,
+            "ci_excludes_zero": true,
+            "interpretation": "Positive favors Full 6-channel model"
+        },
+        {
+            "comparison": "Uncertainty minus No-Uncertainty AURC",
+            "observed_difference": 0.058181655826401474,
+            "valid_repetitions": 5000,
+            "ci_low": 0.03776923363333689,
+            "ci_high": 0.08024843109121507,
+            "ci_excludes_zero": true,
+            "interpretation": "Positive favors No-Uncertainty 5-channel model"
+        }
+    ],
+    "equal_budget_severe_recall": [
+        {
+            "method": "Full_Risk_CNN_6ch",
+            "review_budget_pct": 10.0,
+            "images_reviewed": 46,
+            "total_severe_images": 45,
+            "severe_images_found": 11,
+            "severe_failure_recall": 0.24444444444444444,
+            "review_precision": 0.2391304347826087
+        },
+        {
+            "method": "Risk_CNN_without_uncertainty_5ch",
+            "review_budget_pct": 10.0,
+            "images_reviewed": 46,
+            "total_severe_images": 45,
+            "severe_images_found": 9,
+            "severe_failure_recall": 0.2,
+            "review_precision": 0.1956521739130435
+        },
+        {
+            "method": "Uncertainty_only",
+            "review_budget_pct": 10.0,
+            "images_reviewed": 46,
+            "total_severe_images": 45,
+            "severe_images_found": 13,
+            "severe_failure_recall": 0.28888888888888886,
+            "review_precision": 0.2826086956521739
+        },
+        {
+            "method": "Full_Risk_CNN_6ch",
+            "review_budget_pct": 20.0,
+            "images_reviewed": 93,
+            "total_severe_images": 45,
+            "severe_images_found": 17,
+            "severe_failure_recall": 0.37777777777777777,
+            "review_precision": 0.1827956989247312
+        },
+        {
+            "method": "Risk_CNN_without_uncertainty_5ch",
+            "review_budget_pct": 20.0,
+            "images_reviewed": 93,
+            "total_severe_images": 45,
+            "severe_images_found": 20,
+            "severe_failure_recall": 0.4444444444444444,
+            "review_precision": 0.21505376344086022
+        },
+        {
+            "method": "Uncertainty_only",
+            "review_budget_pct": 20.0,
+            "images_reviewed": 93,
+            "total_severe_images": 45,
+            "severe_images_found": 18,
+            "severe_failure_recall": 0.4,
+            "review_precision": 0.1935483870967742
+        },
+        {
+            "method": "Full_Risk_CNN_6ch",
+            "review_budget_pct": 25.0,
+            "images_reviewed": 117,
+            "total_severe_images": 45,
+            "severe_images_found": 20,
+            "severe_failure_recall": 0.4444444444444444,
+            "review_precision": 0.17094017094017094
+        },
+        {
+            "method": "Risk_CNN_without_uncertainty_5ch",
+            "review_budget_pct": 25.0,
+            "images_reviewed": 117,
+            "total_severe_images": 45,
+            "severe_images_found": 22,
+            "severe_failure_recall": 0.4888888888888889,
+            "review_precision": 0.18803418803418803
+        },
+        {
+            "method": "Uncertainty_only",
+            "review_budget_pct": 25.0,
+            "images_reviewed": 117,
+            "total_severe_images": 45,
+            "severe_images_found": 24,
+            "severe_failure_recall": 0.5333333333333333,
+            "review_precision": 0.20512820512820512
+        },
+        {
+            "method": "Full_Risk_CNN_6ch",
+            "review_budget_pct": 50.0,
+            "images_reviewed": 234,
+            "total_severe_images": 45,
+            "severe_images_found": 37,
+            "severe_failure_recall": 0.8222222222222222,
+            "review_precision": 0.1581196581196581
+        },
+        {
+            "method": "Risk_CNN_without_uncertainty_5ch",
+            "review_budget_pct": 50.0,
+            "images_reviewed": 234,
+            "total_severe_images": 45,
+            "severe_images_found": 34,
+            "severe_failure_recall": 0.7555555555555555,
+            "review_precision": 0.1452991452991453
+        },
+        {
+            "method": "Uncertainty_only",
+            "review_budget_pct": 50.0,
+            "images_reviewed": 234,
+            "total_severe_images": 45,
+            "severe_images_found": 35,
+            "severe_failure_recall": 0.7777777777777778,
+            "review_precision": 0.14957264957264957
+        }
+    ],
+    "inference_seconds": 74.65888789994642,
+    "bootstrap_repetitions": 5000,
+    "note": "This is a frozen, post-hoc paired comparison. The 469-image B-mode holdout had already been evaluated in Cell 102 for the original protocol. Experiment C was trained only on the 128-image training split and selected using the 32-image validation split. No holdout result was used to train, tune, or select either model. Patient-level independence remains unverified."
+}

@@ -1,0 +1,102 @@
+{
+    "protocol": "blocked_protocol_v1",
+    "training_images": 128,
+    "validation_images": 32,
+    "training_target": "target_delta_dice",
+    "primary_budget": 0.25,
+    "benefit_threshold": 0.01,
+    "candidate_models": {
+        "Mean_Baseline": {
+            "features": [
+                "mask_area_fraction",
+                "boundary_area_fraction",
+                "empty_boundary",
+                "empty_prediction",
+                "risk_mean",
+                "risk_top10",
+                "fp_risk_mean",
+                "fn_risk_mean",
+                "fp_risk_top10",
+                "fn_risk_top10",
+                "uncertainty_mean",
+                "uncertainty_top10",
+                "global_uncertainty_mean"
+            ],
+            "hyperparameters": "DummyRegressor()"
+        },
+        "Ridge": {
+            "features": [
+                "mask_area_fraction",
+                "boundary_area_fraction",
+                "empty_boundary",
+                "empty_prediction",
+                "risk_mean",
+                "risk_top10",
+                "fp_risk_mean",
+                "fn_risk_mean",
+                "fp_risk_top10",
+                "fn_risk_top10",
+                "uncertainty_mean",
+                "uncertainty_top10",
+                "global_uncertainty_mean"
+            ],
+            "hyperparameters": "Pipeline(steps=[('scale', StandardScaler()), ('ridge', Ridge(alpha=10.0))])"
+        },
+        "Random_Forest": {
+            "features": [
+                "mask_area_fraction",
+                "boundary_area_fraction",
+                "empty_boundary",
+                "empty_prediction",
+                "risk_mean",
+                "risk_top10",
+                "fp_risk_mean",
+                "fn_risk_mean",
+                "fp_risk_top10",
+                "fn_risk_top10",
+                "uncertainty_mean",
+                "uncertainty_top10",
+                "global_uncertainty_mean"
+            ],
+            "hyperparameters": "RandomForestRegressor(max_depth=3, min_samples_leaf=10, n_estimators=200,\n                      n_jobs=1, random_state=42)"
+        },
+        "Gradient_Boosting": {
+            "features": [
+                "mask_area_fraction",
+                "boundary_area_fraction",
+                "empty_boundary",
+                "empty_prediction",
+                "risk_mean",
+                "risk_top10",
+                "fp_risk_mean",
+                "fn_risk_mean",
+                "fp_risk_top10",
+                "fn_risk_top10",
+                "uncertainty_mean",
+                "uncertainty_top10",
+                "global_uncertainty_mean"
+            ],
+            "hyperparameters": "GradientBoostingRegressor(learning_rate=0.05, max_depth=2, min_samples_leaf=10,\n                          n_estimators=50, random_state=42)"
+        },
+        "Ridge_No_Learned_Risk": {
+            "features": [
+                "mask_area_fraction",
+                "boundary_area_fraction",
+                "empty_boundary",
+                "empty_prediction",
+                "uncertainty_mean",
+                "uncertainty_top10",
+                "global_uncertainty_mean"
+            ],
+            "hyperparameters": "Pipeline(steps=[('scale', StandardScaler()), ('ridge', Ridge(alpha=10.0))])"
+        }
+    },
+    "selection_rule": "Highest validation overall Dice gain at fixed 25 percent refinement budget",
+    "base_checkpoint_sha256": "ae3d21ee3a64674737b059d8c6c6db75660ccbde0ee3827a193270529d9ff4a0",
+    "risk_checkpoint_sha256": "2b3fdf00c8af7d1a057015d9e8971c6256cff71baf8f59c417e9f6e305d1a96f",
+    "refiner_checkpoint_sha256": "72dcd766a1eb8bcc395212b28e259b2d2395f87d1b0a3c53c2a36f23b4c82f38",
+    "oof_dataset_sha256": "28e8ddf823c3d6617b85f41e38581b91daf218d7cade53dda94be80796fff1f2",
+    "ground_truth_in_features": false,
+    "calibration_evaluated": false,
+    "holdout_evaluated": false
+}

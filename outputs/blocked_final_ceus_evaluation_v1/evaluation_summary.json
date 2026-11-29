@@ -1,0 +1,65 @@
+{
+    "protocol": "blocked_final_evaluation_v1",
+    "modality": "CEUS",
+    "images": 100,
+    "provisional_blocks": 76,
+    "diagnostic_budget_count": 25,
+    "flag_results": {
+        "images": 100,
+        "accepted": 47,
+        "refined": 0,
+        "flagged": 53,
+        "automated_coverage": 0.47,
+        "all_image_dice": 0.6477572706885455,
+        "automated_dice": 0.7427623688327087,
+        "flagged_subset_dice": 0.5635074666739098,
+        "severe_failures": 26,
+        "severe_failures_flagged": 20,
+        "missed_severe_failures": 6,
+        "flag_recall": 0.7692307692307693,
+        "flag_precision": 0.37735849056603776
+    },
+    "risk_results": {
+        "boundary_pixels": 944729,
+        "error_prevalence": 0.34717892644345627,
+        "learned_error_ap": 0.4627074049892471,
+        "uncertainty_error_ap": 0.44716921046519464,
+        "learned_spearman": 0.5174557455745574,
+        "uncertainty_spearman": 0.48663666366636654,
+        "spearman_difference": 0.030819081908190882,
+        "aurc_Learned_Risk": 0.25679670086760575,
+        "aurc_Uncertainty": 0.2607528088686902,
+        "aurc_Oracle": 0.17535389802443685,
+        "spearman_diff_ci_low": -0.1882918051269972,
+        "spearman_diff_ci_high": 0.24320191150544898
+    },
+    "benefit_results": {
+        "mae": 0.03139532357664018,
+        "rmse": 0.040220830971059385,
+        "r2": 0.00524855981351402,
+        "spearman": 0.39807980798079806,
+        "benefit_ap": 0.7084220907032165,
+        "benefit_prevalence": 0.56,
+        "sign_accuracy": 0.66
+    },
+    "boundary_results": {
+        "selected_area_pct": 14.415420532226562,
+        "pixel_weighted_error_coverage_pct": 41.6179206139338,
+        "mean_image_error_coverage_pct": 53.49742961551025,
+        "boundary_oracle_dice": 0.7871597124856125,
+        "oracle_selection_gain": 0.02615916232306793
+    },
+    "model_hashes": {
+        "base_checkpoint": "ae3d21ee3a64674737b059d8c6c6db75660ccbde0ee3827a193270529d9ff4a0",
+        "risk_checkpoint": "2b3fdf00c8af7d1a057015d9e8971c6256cff71baf8f59c417e9f6e305d1a96f",
+        "refiner_checkpoint": "72dcd766a1eb8bcc395212b28e259b2d2395f87d1b0a3c53c2a36f23b4c82f38",
+        "predictor": "5852998bc8ef0ca822284afe19e5014959eabe71fc36dbffa69ec7d9cde002ec"
+    },
+    "policy_sha256": "b2adf23ef507d3bee88a3e8f0af2a0ecee7ee5dfe6bd8e00023031c95bed599a",
+    "final_protocol_sha256": "050c4d5cb1562d43e6b366a52648b888db1878f5023076b7da32e83f0956db73",
+    "model_weights_updated": false,
+    "thresholds_modified": false,
+    "patient_level_independence_verified": false,
+    "diagnostic_refinement_run_for_all_images": true,
+    "frozen_policy_refinement_calls": 0
+}

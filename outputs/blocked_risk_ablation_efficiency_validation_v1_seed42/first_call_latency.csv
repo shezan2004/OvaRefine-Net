@@ -1,0 +1,3 @@
+method,image_id,latency_ms,measurement,warmup_before_measurement
+Full_Risk_CNN_6ch,1,45.13510513305664,first_model_forward_after_cuda_context_initialization,False
+Risk_CNN_without_uncertainty_5ch,1,22.65292739868164,first_model_forward_after_cuda_context_initialization,False

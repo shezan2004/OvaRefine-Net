@@ -1,0 +1,6 @@
+dice_change_threshold,beneficial_images,harmful_images,within_threshold
+0.0,17,15,0
+0.005,17,13,2
+0.01,16,11,5
+0.02,13,9,10
+0.05,4,3,25

@@ -1,0 +1,16 @@
+group_a,image_a,group_b,image_b,phash_distance,pixel_mae,pixel_correlation,mask_iou,high_similarity_flag,annotation_disagreement_flag,split_pair,mask_disagreement
+seg_train,942,failure_dev,943,0,0.026878368109464645,0.9914959308535227,0.033623417721518986,True,True,failure_dev / seg_train,True
+seg_train,1128,seg_val,1129,2,0.04261937737464905,0.9853493416643969,0.9646937193073145,True,False,seg_train / seg_val,False
+seg_train,1394,original_val,1393,2,0.027798444032669067,0.9912190155486311,0.9142712208319242,True,False,original_val / seg_train,False
+seg_train,888,seg_val,891,4,0.035462185740470886,0.9916899266360247,0.015129183284203226,False,True,seg_train / seg_val,True
+seg_train,252,original_val,253,0,0.020471710711717606,0.9936459079587846,0.9909608302644795,True,False,original_val / seg_train,False
+seg_train,40,original_val,39,2,0.019505560398101807,0.9859851232825613,0.9384505703422054,True,False,original_val / seg_train,False
+seg_train,366,failure_dev,368,0,0.011508917436003685,0.9968800054435559,0.8980891719745223,True,False,failure_dev / seg_train,False
+seg_train,1249,failure_dev,1250,0,0.03262672200798988,0.9895827232183347,0.9885858835143139,True,False,failure_dev / seg_train,False
+seg_train,146,original_val,144,0,0.026885986328125,0.9890364538095917,0.7331691297208539,True,False,original_val / seg_train,False
+seg_train,82,original_val,84,0,0.019189853221178055,0.9877181460726747,0.6534039334341907,True,False,original_val / seg_train,False
+seg_train,226,original_val,225,6,0.02155625820159912,0.9945017010224158,0.953403977355204,False,False,original_val / seg_train,False
+seg_train,233,failure_dev,232,4,0.01657004840672016,0.9956640096257143,0.9146757679180887,False,False,failure_dev / seg_train,False
+seg_train,233,original_val,234,2,0.02581336535513401,0.9876179698240182,0.7596063730084348,True,False,original_val / seg_train,False
+seg_train,195,failure_dev,446,4,0.030090292915701866,0.9806371481676646,0.9682996013492794,False,False,failure_dev / seg_train,False
+seg_val,1292,failure_dev,1290,0,0.022718243300914764,0.9936081037039451,0.9896972780462987,True,False,failure_dev / seg_val,False

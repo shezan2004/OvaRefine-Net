@@ -1,0 +1,12 @@
+{
+    "best_epoch": 29,
+    "epochs_completed": 30,
+    "best_val_dice": 0.7508051155135036,
+    "best_val_iou": 0.6517072603106498,
+    "training_seconds": 1527.9103218000382,
+    "peak_allocated_vram_gib": 0.2652158737182617,
+    "trainable_parameters": 1964097,
+    "training_images": 720,
+    "validation_images": 80,
+    "holdout_evaluated": false
+}

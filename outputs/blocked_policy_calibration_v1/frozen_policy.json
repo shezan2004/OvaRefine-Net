@@ -1,0 +1,51 @@
+{
+    "protocol": "blocked_protocol_v1",
+    "selected_policy": "No_Refinement",
+    "selection_reason": "No candidate passed conservative calibration criteria.",
+    "calibration_images": 40,
+    "calibration_blocks": 36,
+    "refinement_budget": 0.25,
+    "target_calibration_flag_rate": 0.2,
+    "flag_score": "uncertainty_top10",
+    "flag_threshold": 0.9854985475540161,
+    "empty_boundary_always_flag": true,
+    "flag_precedes_refinement": true,
+    "refinement_score": null,
+    "refinement_threshold": null,
+    "positive_benefit_required": false,
+    "budget_scope": "evaluation_cohort",
+    "thresholds_frozen": true,
+    "candidate_policy_thresholds": {
+        "No_Refinement": {
+            "score_column": null,
+            "threshold": null
+        },
+        "Benefit_Predictor": {
+            "score_column": "predicted_benefit",
+            "threshold": 0.007680007293705916
+        },
+        "Uncertainty_Only": {
+            "score_column": "uncertainty_top10",
+            "threshold": 0.9618942141532898
+        },
+        "Risk_Only": {
+            "score_column": "risk_top10",
+            "threshold": 0.9091247916221619
+        }
+    },
+    "calibration_selection_rule": {
+        "positive_mean_gain": true,
+        "positive_bootstrap_lower_bound": true,
+        "maximum_meaningful_harm_cases": 0,
+        "harm_threshold": 0.01
+    },
+    "base_checkpoint_sha256": "ae3d21ee3a64674737b059d8c6c6db75660ccbde0ee3827a193270529d9ff4a0",
+    "risk_checkpoint_sha256": "2b3fdf00c8af7d1a057015d9e8971c6256cff71baf8f59c417e9f6e305d1a96f",
+    "refiner_checkpoint_sha256": "72dcd766a1eb8bcc395212b28e259b2d2395f87d1b0a3c53c2a36f23b4c82f38",
+    "predictor_sha256": "5852998bc8ef0ca822284afe19e5014959eabe71fc36dbffa69ec7d9cde002ec",
+    "boundary_width": 10,
+    "segmentation_threshold": 0.5,
+    "calibration_evaluated": true,
+    "source_holdout_evaluated": false,
+    "ceus_holdout_evaluated": false
+}

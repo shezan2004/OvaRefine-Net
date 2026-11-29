@@ -1,0 +1,7 @@
+group,broad_pairs,strict_pairs,strict_mask_disagreement
+seg_train,24,9,1
+seg_val,0,0,0
+failure_dev,1,0,0
+original_val,13,1,0
+ceus_train,7,0,0
+ceus_val,22,0,0

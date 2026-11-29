@@ -1,0 +1,7 @@
+partition,empty,small,medium,large,full
+blocked_seg_train,0,152,355,213,0
+blocked_seg_val,0,18,37,25,0
+blocked_failure_dev,0,43,99,58,0
+blocked_source_holdout,0,119,233,117,0
+blocked_ceus_dev,0,1,37,32,0
+blocked_ceus_holdout,0,1,52,47,0

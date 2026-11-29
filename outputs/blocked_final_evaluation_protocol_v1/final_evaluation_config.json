@@ -1,0 +1,191 @@
+{
+    "protocol": "blocked_final_evaluation_v1",
+    "parent_protocol": "blocked_protocol_v1",
+    "status": "FROZEN",
+    "source_dataset": {
+        "subset": "OTU_2d",
+        "partition": "blocked_source_holdout",
+        "images": 469,
+        "modality": "B-mode"
+    },
+    "target_dataset": {
+        "subset": "OTU_3d",
+        "partition": "blocked_ceus_holdout",
+        "images": 100,
+        "modality": "CEUS",
+        "zero_shot": true
+    },
+    "total_holdout_images": 569,
+    "selected_policy": "No_Refinement",
+    "flag_threshold": 0.9854985475540161,
+    "evaluation_methods": {
+        "Baseline": {
+            "description": "Original U-Net mask for every image"
+        },
+        "Always_Refine": {
+            "description": "Candidate refinement for every image"
+        },
+        "Frozen_Policy": {
+            "description": "Calibrated uncertainty-based Accept-Flag",
+            "refinement_enabled": false,
+            "flag_threshold": 0.9854985475540161
+        },
+        "Benefit_Predictor_25": {
+            "description": "Rank by predicted refinement benefit",
+            "budget": 0.25,
+            "exclude_flagged": true
+        },
+        "Uncertainty_Only_25": {
+            "description": "Rank by conventional uncertainty",
+            "budget": 0.25,
+            "exclude_flagged": true
+        },
+        "Risk_Only_25": {
+            "description": "Rank by learned error risk",
+            "budget": 0.25,
+            "exclude_flagged": true
+        },
+        "Random_25": {
+            "description": "Random selection from eligible images",
+            "budget": 0.25,
+            "exclude_flagged": true,
+            "repetitions": 1000,
+            "seed": 42
+        },
+        "Oracle_25": {
+            "description": "Rank by actual Dice gain",
+            "budget": 0.25,
+            "exclude_flagged": true,
+            "diagnostic_only": true
+        }
+    },
+    "metrics": {
+        "segmentation": [
+            "mean_dice",
+            "median_dice",
+            "mean_iou",
+            "mean_hd95_resized_pixels",
+            "total_fp_pixels",
+            "total_fn_pixels"
+        ],
+        "refinement": [
+            "paired_mean_dice_gain",
+            "improved_images",
+            "worsened_images",
+            "unchanged_images",
+            "meaningful_harm_count",
+            "correction_precision",
+            "net_error_reduction"
+        ],
+        "risk_estimation": [
+            "pixel_error_average_precision",
+            "pixel_uncertainty_average_precision",
+            "image_level_spearman",
+            "area_under_risk_coverage_curve",
+            "accepted_dice_at_25_50_75_100_percent"
+        ],
+        "benefit_prediction": [
+            "mae",
+            "rmse",
+            "r2",
+            "spearman",
+            "benefit_average_precision"
+        ],
+        "failure_flagging": [
+            "accepted_images",
+            "flagged_images",
+            "automated_coverage",
+            "automated_subset_dice",
+            "severe_failures",
+            "flag_recall",
+            "flag_precision",
+            "missed_severe_failures"
+        ]
+    },
+    "statistics": {
+        "bootstrap_repetitions": 5000,
+        "confidence_level": 0.95,
+        "random_seed": 42,
+        "resampling_unit": "provisional_similarity_block",
+        "paired_comparison": true,
+        "fixed_policy_actions_for_gain_bootstrap": true,
+        "independent_patient_groups_verified": false,
+        "dice_improvement_tolerance": 1e-08,
+        "meaningful_harm_threshold": 0.01,
+        "meaningful_benefit_threshold": 0.01,
+        "severe_failure_dice_threshold": 0.5,
+        "multiple_comparisons": "Secondary comparisons are exploratory"
+    },
+    "evaluation_rules": {
+        "image_size": 256,
+        "segmentation_threshold": 0.5,
+        "boundary_width": 10,
+        "uncertainty_formula": "4*p*(1-p)",
+        "risk_aggregation": "Top 10 percent mean",
+        "empty_boundary_ranking_score": 1.1,
+        "empty_boundary_always_flag": true,
+        "refinement_max_delta": 2.0,
+        "refinement_budget": 0.25,
+        "budget_scope": "whole_evaluation_cohort",
+        "budget_count": "min(floor(0.25*N), eligible_count)",
+        "eligible_images": "Non-flagged images only",
+        "diagnostic_budget_selection": "Fixed-budget ranking without threshold retuning",
+        "ranking_tie_break": "image_id ascending",
+        "flagged_images_all_image_dice": "Retain baseline mask for diagnostic scoring",
+        "automated_subset": "ACCEPT or REFINE images only",
+        "pixel_error_evaluation_region": "Predicted boundary band only",
+        "hd95_units": "Resized image pixels, not millimetres",
+        "hd95_definition": "Maximum of directed 95th percentile surface distances",
+        "hd95_empty_mask_rule": "Both empty: 0; one empty: image diagonal penalty",
+        "hd95_empty_case_count_reported": true,
+        "ceus_adaptation": false,
+        "holdout_threshold_tuning": false,
+        "holdout_model_selection": false,
+        "holdout_retraining": false
+    },
+    "model_hashes": {
+        "base_checkpoint": "ae3d21ee3a64674737b059d8c6c6db75660ccbde0ee3827a193270529d9ff4a0",
+        "risk_checkpoint": "2b3fdf00c8af7d1a057015d9e8971c6256cff71baf8f59c417e9f6e305d1a96f",
+        "refiner_checkpoint": "72dcd766a1eb8bcc395212b28e259b2d2395f87d1b0a3c53c2a36f23b4c82f38",
+        "predictor": "5852998bc8ef0ca822284afe19e5014959eabe71fc36dbffa69ec7d9cde002ec"
+    },
+    "policy_sha256": "b2adf23ef507d3bee88a3e8f0af2a0ecee7ee5dfe6bd8e00023031c95bed599a",
+    "manifest_sha256": "b2d033f8c596ca3b87d6aa667b4c4a66eebda19297eed371d36486a4fcf2ce17",
+    "benchmark_config_sha256": "e2c98225a0ad173691665acf4cf6263f2d7099b346954be33043ab852f246fe1",
+    "primary_comparison": {
+        "methods": [
+            "Frozen_Policy",
+            "Baseline"
+        ],
+        "purpose": "Evaluate failure flagging and automated coverage without changing segmentation masks",
+        "report": [
+            "all_image_dice",
+            "automated_coverage",
+            "automated_subset_dice",
+            "flag_recall",
+            "flag_precision"
+        ]
+    },
+    "secondary_comparison": {
+        "methods": [
+            "Benefit_Predictor_25",
+            "Uncertainty_Only_25",
+            "Risk_Only_25",
+            "Random_25",
+            "Oracle_25",
+            "Always_Refine"
+        ],
+        "purpose": "Diagnostic comparison of refinement benefit and harm"
+    },
+    "limitations": [
+        "Similarity blocks are provisional, not verified patient identifiers.",
+        "Earlier exploratory experiments used images from the same overall dataset.",
+        "The reallocated holdouts are not untouched external datasets.",
+        "Clinical safety has not been established.",
+        "The frozen policy does not activate learned selective refinement."
+    ],
+    "holdout_images_loaded": false,
+    "holdout_inference_performed": false,
+    "source_holdout_evaluated": false,
+    "ceus_holdout_evaluated": false
+}

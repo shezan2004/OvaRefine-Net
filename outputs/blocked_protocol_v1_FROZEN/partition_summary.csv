@@ -1,0 +1,9 @@
+partition,images,blocks
+blocked_seg_train,720,664
+blocked_seg_val,80,73
+blocked_failure_train,128,119
+blocked_failure_val,32,29
+blocked_policy_calibration,40,36
+blocked_source_holdout,469,432
+blocked_ceus_dev,70,52
+blocked_ceus_holdout,100,76

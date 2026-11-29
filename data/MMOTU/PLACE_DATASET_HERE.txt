@@ -1,0 +1,1 @@
+Place the downloaded OTU_2d and OTU_3d folders here. This starter ZIP does not include patient ultrasound images, masks or pretrained model weights.

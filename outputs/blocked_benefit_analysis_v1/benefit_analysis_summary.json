@@ -1,0 +1,31 @@
+{
+    "protocol": "blocked_protocol_v1",
+    "validation_images": 32,
+    "validation_blocks": 29,
+    "baseline_dice": 0.8156284030934873,
+    "always_refine_dice": 0.8173272645161986,
+    "mean_gain": 0.001698861422711479,
+    "improved_images": 17,
+    "worsened_images": 15,
+    "unchanged_images": 0,
+    "correction_precision": 0.543894523326572,
+    "net_error_reduction": 2164,
+    "oracle_selection_dice": 0.8344135772967417,
+    "oracle_selection_gain": 0.018785174203254474,
+    "boundary_oracle_gain": 0.12433474051972476,
+    "gain_ci": [
+        -0.0153367452973845,
+        0.018029009175847596
+    ],
+    "oracle_gain_ci": [
+        0.01126720355351387,
+        0.027723398841228843
+    ],
+    "risk_gain_spearman": -0.11033724340175952,
+    "uncertainty_gain_spearman": 0.19391495601173017,
+    "oof_images": 128,
+    "oof_folds": 4,
+    "checkpoint_selection_split": true,
+    "calibration_evaluated": false,
+    "holdout_evaluated": false
+}

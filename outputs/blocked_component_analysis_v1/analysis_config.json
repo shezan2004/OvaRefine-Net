@@ -1,0 +1,23 @@
+{
+    "analysis_type": "post_hoc_exploratory",
+    "protocol": "blocked_final_evaluation_v1",
+    "protocol_sha256": "050c4d5cb1562d43e6b366a52648b888db1878f5023076b7da32e83f0956db73",
+    "bootstrap_repetitions": 5000,
+    "bootstrap_unit": "provisional_similarity_block",
+    "rankings_recomputed_in_bootstrap": true,
+    "review_budgets": [
+        0.1,
+        0.2,
+        0.25,
+        0.5
+    ],
+    "severe_failure_threshold": 0.5,
+    "source_images": 469,
+    "ceus_images": 100,
+    "patient_level_independence_verified": false,
+    "multiple_comparison_adjustment": false,
+    "model_weights_updated": false,
+    "new_image_inference": false,
+    "policy_modified": false,
+    "thresholds_modified": false
+}

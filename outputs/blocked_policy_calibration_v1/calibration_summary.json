@@ -1,0 +1,15 @@
+{
+    "selected_policy": "No_Refinement",
+    "baseline_dice": 0.7955220314581959,
+    "always_refine_dice": 0.7980179207001014,
+    "policy_dice": 0.7955220314581959,
+    "policy_gain": 0.0,
+    "accepted": 32,
+    "refined": 0,
+    "flagged": 8,
+    "automated_coverage": 0.8,
+    "severe_failures": 2,
+    "severe_failures_flagged": 2,
+    "flag_recall": 1.0,
+    "flag_precision": 0.25
+}

@@ -1,0 +1,20 @@
+{
+    "analysis_type": "post_hoc_qualitative",
+    "selection_method": "Deterministic outcome-based case selection",
+    "representative_random_sample": false,
+    "selected_images": 10,
+    "protocol_sha256": "050c4d5cb1562d43e6b366a52648b888db1878f5023076b7da32e83f0956db73",
+    "model_hashes": {
+        "base_checkpoint": "ae3d21ee3a64674737b059d8c6c6db75660ccbde0ee3827a193270529d9ff4a0",
+        "risk_checkpoint": "2b3fdf00c8af7d1a057015d9e8971c6256cff71baf8f59c417e9f6e305d1a96f",
+        "refiner_checkpoint": "72dcd766a1eb8bcc395212b28e259b2d2395f87d1b0a3c53c2a36f23b4c82f38",
+        "predictor": "5852998bc8ef0ca822284afe19e5014959eabe71fc36dbffa69ec7d9cde002ec"
+    },
+    "risk_map_region": "Predicted boundary band",
+    "risk_scores_probability_calibrated": false,
+    "candidate_refinement_is_diagnostic": true,
+    "frozen_policy_refinement_enabled": false,
+    "model_weights_updated": false,
+    "thresholds_modified": false,
+    "patient_level_independence_verified": false
+}

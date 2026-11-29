@@ -1,0 +1,9 @@
+scope,method,execution_position,count
+Full_pipeline_wall_clock,Full_Risk_CNN_6ch,1,212
+Full_pipeline_wall_clock,Full_Risk_CNN_6ch,2,188
+Full_pipeline_wall_clock,Risk_CNN_without_uncertainty_5ch,1,188
+Full_pipeline_wall_clock,Risk_CNN_without_uncertainty_5ch,2,212
+Risk_CNN_only_GPU,Full_Risk_CNN_6ch,1,197
+Risk_CNN_only_GPU,Full_Risk_CNN_6ch,2,203
+Risk_CNN_only_GPU,Risk_CNN_without_uncertainty_5ch,1,203
+Risk_CNN_only_GPU,Risk_CNN_without_uncertainty_5ch,2,197

@@ -1,0 +1,12 @@
+{
+  "analysis_type": "exploratory_post_hoc",
+  "bootstrap_repetitions": 5000,
+  "random_seed": 42,
+  "meaningful_dice_change": 0.01,
+  "patient_independence": "unverified",
+  "final_protocol_sha256": "050c4d5cb1562d43e6b366a52648b888db1878f5023076b7da32e83f0956db73",
+  "source_csv_sha256": "028e74ed279aeffbccf55fde3a48f82eddc06b22629ed70ea71471d5a0a5a38f",
+  "ceus_csv_sha256": "a9bb3605b3501064c73ee07686f2034e7a3cb2dff3e67b66779d86947dfda9cb",
+  "model_retrained": false,
+  "policy_modified": false
+}
